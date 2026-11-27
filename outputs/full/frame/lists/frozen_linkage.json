@@ -1,0 +1,14 @@
+{
+  "config_sha256": "77691e2b10eb7cfd235c1fefa24285ef234153908bf1960fce309e904b58aeb1",
+  "thresholds": {
+    "title_jaccard_accept": 0.9,
+    "author_word_jaccard_accept": 0.8,
+    "candidate_title_jaccard": 0.6,
+    "ambiguity_margin": 0.05,
+    "block": "first non-article title word, prefix 8 characters",
+    "year_rule": "2018 edition with publish year within 1 of cohort",
+    "author_rule": "best pair of normalized author word sets",
+    "editions": "direct frozen work/redirect key OR same title-author rule; ambiguous excluded"
+  },
+  "frozen_utc": "2026-11-14T12:57:17.651458+00:00"
+}

@@ -1,0 +1,7 @@
+group_var,group,tp,fn,fp,recall,wilson_lo,wilson_hi,precision
+coh,1926,34,21,1,0.6182,0.4861,0.7348,0.9714
+coh,1931,33,15,2,0.6875,0.5467,0.8005,0.9429
+renewed,False,35,17,3,0.6731,0.5376,0.7848,0.9211
+renewed,True,32,19,0,0.6275,0.4902,0.7468,1.0
+renewed_True_coh,1926,16,12,0,0.5714,,,1.0
+renewed_True_coh,1931,16,7,0,0.6957,,,1.0

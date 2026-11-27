@@ -1,0 +1,5 @@
+sheet,n_expected,n_compared,agree,percent,kappa,ac1,top_class_share,rule
+renewal,300,300,295,0.983,0.967,0.978,0.515,kappa
+work_links,408,408,372,0.912,0.898,0.911,0.365,kappa
+edition_links,400,400,399,0.998,0.922,0.997,0.984,"percent+AC1 (top class >0.90, decision 026)"
+workyears,400,400,373,0.932,0.884,0.905,0.477,kappa

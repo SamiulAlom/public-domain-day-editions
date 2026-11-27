@@ -1,0 +1,13 @@
+{
+  "data_date": "2026-11-01",
+  "fame_counts": {
+    "no": 46,
+    "unknown": 21933,
+    "yes": 182
+  },
+  "fame_cutoff": "2018-07-01",
+  "first_revision_api": "https://www.mediawiki.org/wiki/API:Revisions",
+  "limitation": "Current, not historical, Wikidata mapping; survivor and changed-sitelink bias possible. Unmatched is unknown.",
+  "platform": "Kaggle CPU",
+  "wikidata_mapping": "current P648 and current enwiki sitelinks"
+}

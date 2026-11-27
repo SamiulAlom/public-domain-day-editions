@@ -1,0 +1,43 @@
+{
+  "build": "43a9f59d7aeabd463fce91eb5ed1984e829f503a82f1e786a73a7df0b4f0f8c4",
+  "new_plan_hashes": {
+    "analysis_plan.md": "1a48db79a2233cef8b558d3f72ef8b378b090ec642b8f3a448ad7a70d47e4b11",
+    "compute_plan.md": "1013e8fd9554d0766e2501907e24a89e0a2b34cf12d1bb65d6829d7929764224"
+  },
+  "frame_sha256": "8cb21ec3106162ac0a113a793ec29b3aa305cb9918fe57f52ad26c27731f84b3",
+  "snapshot_runs": [
+    "dump_12m_20161231",
+    "dump_12m_20171231",
+    "dump_12m_20181231",
+    "dump_12m_20191231",
+    "dump_12m_20201231",
+    "dump_12m_20211130",
+    "dump_12m_20221130",
+    "dump_12m_20231231",
+    "dump_12m_20251231",
+    "dump_6m_20170630",
+    "dump_6m_20180630",
+    "dump_6m_20190630",
+    "dump_6m_20200630",
+    "dump_6m_20220731",
+    "dump_6m_20230630",
+    "dump_6m_20240531",
+    "dump_6m_20250630",
+    "dump_6m_20260630",
+    "dump_9m_20130930",
+    "dump_9m_20140930",
+    "dump_9m_20150930",
+    "dump_9m_20160930",
+    "dump_9m_20170930",
+    "dump_9m_20180930",
+    "dump_9m_20190930",
+    "dump_9m_20200930",
+    "dump_9m_20210922",
+    "dump_9m_20220930",
+    "dump_9m_20230930",
+    "dump_9m_20240930",
+    "dump_9m_20250930",
+    "dump_9m_20260930",
+    "dump_unlimited_20261031"
+  ]
+}

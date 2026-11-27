@@ -1,0 +1,13 @@
+panel,group,period,metric,n,percent,lower_pct,upper_pct,n_column,estimate_column,lower_column,upper_column,source_file,source_row
+a,never_renewed,2012-2018,PPV,17,88.23529411764706,65.66364940511413,96.71202262362074,eligible_n,estimate,wilson_lower,wilson_upper,outputs/full/review/workyear_strata.csv,4
+a,never_renewed,2012-2018,NPV,50,100.0,92.86524008666413,100.0,eligible_n,estimate,wilson_lower,wilson_upper,outputs/full/review/workyear_strata.csv,5
+a,never_renewed,2019-2025,PPV,83,97.59036144578313,91.63369075658369,99.33668338592724,eligible_n,estimate,wilson_lower,wilson_upper,outputs/full/review/workyear_strata.csv,6
+a,never_renewed,2019-2025,NPV,50,100.0,92.86524008666413,100.0,eligible_n,estimate,wilson_lower,wilson_upper,outputs/full/review/workyear_strata.csv,7
+a,renewed,2012-2018,PPV,17,100.0,81.56818649911483,100.0,eligible_n,estimate,wilson_lower,wilson_upper,outputs/full/review/workyear_strata.csv,8
+a,renewed,2012-2018,NPV,50,100.0,92.86524008666413,100.0,eligible_n,estimate,wilson_lower,wilson_upper,outputs/full/review/workyear_strata.csv,9
+a,renewed,2019-2025,PPV,82,96.34146341463415,89.78726535639152,98.74804269184307,eligible_n,estimate,wilson_lower,wilson_upper,outputs/full/review/workyear_strata.csv,10
+a,renewed,2019-2025,NPV,50,96.0,86.53990931249297,98.89611156723802,eligible_n,estimate,wilson_lower,wilson_upper,outputs/full/review/workyear_strata.csv,11
+b,renewal,,Agreement,300,98.3,,,n_compared,percent,,,outputs/full/validation/agreement/agreement.csv,2
+b,work_links,,Agreement,408,91.2,,,n_compared,percent,,,outputs/full/validation/agreement/agreement.csv,3
+b,edition_links,,Agreement,400,99.8,,,n_compared,percent,,,outputs/full/validation/agreement/agreement.csv,4
+b,workyears,,Agreement,400,93.2,,,n_compared,percent,,,outputs/full/validation/agreement/agreement.csv,5

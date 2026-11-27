@@ -1,0 +1,14 @@
+[
+  {
+    "dump": "2020-09-30",
+    "group_gap_pass": true,
+    "pass": true,
+    "pooled_pass": true
+  },
+  {
+    "dump": "2023-09-30",
+    "group_gap_pass": true,
+    "pass": true,
+    "pooled_pass": true
+  }
+]

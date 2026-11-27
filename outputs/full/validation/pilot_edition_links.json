@@ -1,0 +1,113 @@
+{
+  "sheet": "edition_links",
+  "rounds": [
+    {
+      "instructions_sha256": "0c4d7777bf881fe37ee48a26599438be226644b8502b970d450c10f8a8b22a94",
+      "rows": [
+        {
+          "blind_id": "70c4defd1a2e23b7c8f9f5d1b92ff3cc",
+          "coder_1": "1",
+          "coder_2": "1"
+        },
+        {
+          "blind_id": "1ac54612473dafe88f19a4ea6c32d01b",
+          "coder_1": "1",
+          "coder_2": "1"
+        },
+        {
+          "blind_id": "423ef1a2fdd5a793e8f271c32e477c65",
+          "coder_1": "1",
+          "coder_2": "1"
+        },
+        {
+          "blind_id": "ee80eedb6bcbb46717cd52b4317daed1",
+          "coder_1": "1",
+          "coder_2": "1"
+        },
+        {
+          "blind_id": "34162549a994ca844e7d10b8ce8d2dab",
+          "coder_1": "1",
+          "coder_2": "1"
+        },
+        {
+          "blind_id": "770ae4944518ce758f1840a226609666",
+          "coder_1": "1",
+          "coder_2": "1"
+        },
+        {
+          "blind_id": "45170491422ae78d1df5f6c40f51b137",
+          "coder_1": "1",
+          "coder_2": "1"
+        },
+        {
+          "blind_id": "3826be06bb6de40828005d6a1c1a79dc",
+          "coder_1": "1",
+          "coder_2": "1"
+        },
+        {
+          "blind_id": "ef202b3fd0f631f7b62b482700ebd1ac",
+          "coder_1": "1",
+          "coder_2": "1"
+        },
+        {
+          "blind_id": "2a5187bc5d0b364cfef63f559dc4f644",
+          "coder_1": "1",
+          "coder_2": "1"
+        },
+        {
+          "blind_id": "a1558abdfa5af261470418f47f1aab2a",
+          "coder_1": "1",
+          "coder_2": "1"
+        },
+        {
+          "blind_id": "b6baa759506b9ef16536d30a0b0a41a9",
+          "coder_1": "1",
+          "coder_2": "1"
+        },
+        {
+          "blind_id": "8d69b8554fb29e5700922e3c1dc5ba62",
+          "coder_1": "1",
+          "coder_2": "1"
+        },
+        {
+          "blind_id": "07ca775cb1022241975274a4f3dbea0f",
+          "coder_1": "1",
+          "coder_2": "1"
+        },
+        {
+          "blind_id": "cf15c7d4e891ea9bf4c22a3b477e8c65",
+          "coder_1": "1",
+          "coder_2": "1"
+        },
+        {
+          "blind_id": "8e3149bdc8d94e3a421e38fd2e690046",
+          "coder_1": "U",
+          "coder_2": "1"
+        },
+        {
+          "blind_id": "81c01fedf5e7f54cdd3d820d70bf495b",
+          "coder_1": "1",
+          "coder_2": "1"
+        },
+        {
+          "blind_id": "5464ab537bfe25c09a83b62af1001fd2",
+          "coder_1": "1",
+          "coder_2": "1"
+        },
+        {
+          "blind_id": "b7a9e6c95813d879fec559124de4fc36",
+          "coder_1": "1",
+          "coder_2": "1"
+        },
+        {
+          "blind_id": "a56f91e45e8b4bf94cec16f0ab6e5539",
+          "coder_1": "1",
+          "coder_2": "1"
+        }
+      ],
+      "observed_agreement": 0.95,
+      "kappa": 0.0,
+      "decision": "pass"
+    }
+  ]
+}

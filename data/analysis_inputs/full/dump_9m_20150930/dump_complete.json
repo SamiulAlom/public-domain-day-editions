@@ -1,0 +1,63 @@
+{
+  "counts": {
+    "attached": 62110,
+    "parseable": 60755
+  },
+  "dump": "2015-09-30",
+  "frame_sha256": "8cb21ec3106162ac0a113a793ec29b3aa305cb9918fe57f52ad26c27731f84b3",
+  "lag": "9m",
+  "redirect_cycles": {
+    "cycle_count": 16,
+    "cycle_member_count": 16,
+    "cycle_members": [
+      "/authors/OL7140659A",
+      "/books/ia:cihm_81125",
+      "/books/ia:claudiabadjokeba00annm",
+      "/books/ia:dethroningkingho00maci",
+      "/books/ia:greeningofwestbr00nels",
+      "/books/ia:handbookofnorth011stur",
+      "/books/ia:lawrenceleachofs03leac",
+      "/books/ia:mysticalmagicalm00tann",
+      "/books/ia:objectorientedan00pete",
+      "/books/ia:queenofscene00lati",
+      "/books/ia:rhythmaccompanim02irwi",
+      "/books/ia:sylviebruno00carrrich",
+      "/books/ia:washburnfamilyin00wash",
+      "/books/ia:whencircuscameto00yepl_0",
+      "/books/ia:wildanimusshap00shap",
+      "/books/ia:williamhazlitt01birr"
+    ],
+    "cycle_members_cap": 100,
+    "cycle_members_truncated": false
+  },
+  "reference_diagnostics_description": "Reference-representation diagnostics; non-dict forms include ordinary string keys, not necessarily old-schema errors",
+  "reference_non_dict_records": {
+    "editions.authors": 5,
+    "editions.key": 25149551,
+    "editions.location": 602974,
+    "editions.type": 0,
+    "editions.works": 0,
+    "redirects.authors": 0,
+    "redirects.key": 452375,
+    "redirects.location": 452373,
+    "redirects.type": 0,
+    "redirects.works": 0
+  },
+  "resume_replays_gzip_prefix": true,
+  "seconds_this_attempt": 4121.588788794001,
+  "source": {
+    "bytes": 5559447049,
+    "item": "ol_dump_2015-09-30",
+    "md5": "d2515f5ff81e5826ae771bd6c82ea637",
+    "name": "ol_dump_editions_2015-09-30.txt.gz",
+    "url": "https://archive.org/download/ol_dump_2015-09-30/ol_dump_editions_2015-09-30.txt.gz"
+  },
+  "source_quality_counts": {
+    "editions.unparseable_or_ambiguous_year": 876718,
+    "redirects.missing_or_invalid_location": 2
+  },
+  "source_quality_policy": "Counts are diagnostic occurrences per field/reason (may overlap); only crashing field operations receive empty defaults; HEAD year parsing preserved; TSV key authoritative; cycle members and feeders resolve to themselves",
+  "years": [
+    2014
+  ]
+}

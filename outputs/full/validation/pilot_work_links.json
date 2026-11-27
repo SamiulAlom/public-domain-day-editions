@@ -1,0 +1,113 @@
+{
+  "sheet": "work_links",
+  "rounds": [
+    {
+      "instructions_sha256": "b2234c97a1fa4c769c7e3a02d7728da6fbc31f248252321e68995166d5331924",
+      "rows": [
+        {
+          "blind_id": "8090e993206616d30ccad8844354699b",
+          "coder_1": "OL7783392W",
+          "coder_2": "OL7783392W"
+        },
+        {
+          "blind_id": "5ba8198a34127b79b0b4c721e353b758",
+          "coder_1": "OL13264653W OL13341304W OL17951533W OL1847491W OL8688721W OL8729110W",
+          "coder_2": "OL13264653W OL13341304W OL17951533W OL1847491W OL8688721W OL8729110W"
+        },
+        {
+          "blind_id": "1019007b2aa7ebbcfa08350ab37b8223",
+          "coder_1": "OL16294573W",
+          "coder_2": "OL16294573W"
+        },
+        {
+          "blind_id": "0cfffee9e2a1d02b0a052e511a88670c",
+          "coder_1": "OL15328639W",
+          "coder_2": "OL15328639W"
+        },
+        {
+          "blind_id": "a939729f9e0bec7c86b793e0d97ebd8d",
+          "coder_1": "NONE",
+          "coder_2": "NONE"
+        },
+        {
+          "blind_id": "5940fe23a8ad8872c6213c12d9af477f",
+          "coder_1": "OL11332521W OL1340638W",
+          "coder_2": "OL11332521W OL1340638W"
+        },
+        {
+          "blind_id": "807189d3024112f74570f1f5b48c84e3",
+          "coder_1": "NONE",
+          "coder_2": "NONE"
+        },
+        {
+          "blind_id": "46c4bb9107c59a3ed0842e1aa5787d7a",
+          "coder_1": "OL15433618W",
+          "coder_2": "OL15433618W"
+        },
+        {
+          "blind_id": "5bd382d67bc1d29df253e1d113cfa9ef",
+          "coder_1": "OL7576456W",
+          "coder_2": "OL7576456W"
+        },
+        {
+          "blind_id": "198b340d73f51db04c0da43ba67739c4",
+          "coder_1": "NONE",
+          "coder_2": "NONE"
+        },
+        {
+          "blind_id": "57eb78c70cffae7390c5881e216b32a9",
+          "coder_1": "NONE",
+          "coder_2": "NONE"
+        },
+        {
+          "blind_id": "db4a239d6a997a60af9ae3d073783491",
+          "coder_1": "OL10421033W OL10654046W OL13127723W OL15367355W OL16482592W OL16899107W OL18024070W OL207980W OL7871694W OL8667841W OL8818346W",
+          "coder_2": "OL10421033W OL10654046W OL13127723W OL15367355W OL16482592W OL16899107W OL18024070W OL207980W OL7871694W OL8667841W OL8818346W"
+        },
+        {
+          "blind_id": "8026b78515618964d451d666dc1f3c34",
+          "coder_1": "NONE",
+          "coder_2": "NONE"
+        },
+        {
+          "blind_id": "f93b8bc18b9c2e98e58a2616b8d32e1c",
+          "coder_1": "OL5229940W OL7768408W",
+          "coder_2": "OL5229940W OL7768408W"
+        },
+        {
+          "blind_id": "2cbd03b5f8e3c0fa596f08981172fe1a",
+          "coder_1": "NONE",
+          "coder_2": "NONE"
+        },
+        {
+          "blind_id": "2e147253fd544142effdb81bdbb977aa",
+          "coder_1": "OL17141268W OL7433624W",
+          "coder_2": "OL17141268W OL7433624W"
+        },
+        {
+          "blind_id": "d2a1583159a4befa9ea4ae3856b88fad",
+          "coder_1": "OL13093106W OL15098509W OL15598241W OL16310939W OL16312969W OL16906703W OL17592217W OL17614730W OL17649156W OL17926136W OL17986896W OL17990555W",
+          "coder_2": "OL13093106W OL14917789W OL15098509W OL15598241W OL16287033W OL16310939W OL16312969W OL16906703W OL17592217W OL17614730W OL17649156W OL17926136W OL17986896W OL17990555W"
+        },
+        {
+          "blind_id": "ce873ea05a2a7e24b0fc1c9e453373da",
+          "coder_1": "OL4794287W",
+          "coder_2": "OL4794287W"
+        },
+        {
+          "blind_id": "87073edd5871b5eaee154f0833bcd886",
+          "coder_1": "OL11124209W OL143658W OL7517194W OL9251921W",
+          "coder_2": "OL11124209W OL143658W OL7517194W OL9251921W"
+        },
+        {
+          "blind_id": "6880e64ea19bd68f8f92d84e973519b2",
+          "coder_1": "NONE",
+          "coder_2": "NONE"
+        }
+      ],
+      "observed_agreement": 0.95,
+      "kappa": 0.9410029498525073,
+      "decision": "pass"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+gate,scope,value,status,definition
+G1,pooled,0.5435350210012487,NO_GO_OR_NOT_ESTIMABLE,Exact renewal-ID/date match to CCE
+G3,1926,0.4492146596858639,NARROW_GO,Renewed frame linked in 2018
+G3,1931,0.39737991266375544,NARROW_GO,Renewed frame linked in 2018
+G8,pooled,0.9828739450529718,PASS,Parseable publish year among linked editions
+G10,pooled,0.014492753623188406,FAIL,"Observed renewed alive linked Y1, 2012-2018 only"
+G2,pooled,,AWAITING_CODING,Independent blind coding and human adjudication required
+G4,pooled,,AWAITING_CODING,Independent blind coding and human adjudication required
+G5,pooled,,AWAITING_CODING,Independent blind coding and human adjudication required
+G6,pooled,,AWAITING_CODING,Independent blind coding and human adjudication required
+G7,pooled,,AWAITING_CODING,Independent blind coding and human adjudication required
+G12,pooled,,AWAITING_CODING,Independent blind coding and human adjudication required
+G9,pooled,,AWAITING_B2021_B2023,Union of renewed pilot groups pooled; catalogue diagnostics separately
+G11,pooled,,AWAITING_SIMULATION,D1 labelled simulation: 2009-2018; seven entries 2012-2018; six never treated; first five balanced

@@ -1,0 +1,8 @@
+# Sources: outputs/full/validation/agreement/adjudication2_u.csv, outputs/full/validation/u_evidence_renewal.csv, data/analysis_inputs/full/validation/coder/renewal.csv, data/analysis_inputs/full/validation/coded_audits_input.csv, data/analysis_inputs/full/frame/frame.jsonl.gz, outputs/full/validation/audited_metrics.csv
+# Sensitivity scenarios, not observed errors. Fractional counts are expectations. Uniform risk assumes the same OCR miss probability in both pipeline renewal groups.
+# Allocation bounds allow the assumed total expected misses to fall anywhere among OCR-negative cases. The denominator is the audited pipeline-negative arm.
+scenario,assumed_miss_pct,ocr_negative_n,ocr_negative_in_predicted_negative_n,ocr_negative_in_predicted_renewed_n,predicted_negative_n,observed_false_not_renewed_n,expected_total_misses,expected_additional_false_not_renewed,uniform_risk_false_not_renewed_pct,min_pct_unknown_allocation,max_pct_unknown_allocation
+hypothetical OCR misses,1,149,147,2,150,0,1.49,1.47,0.98,0.0,0.9933333333333333333333333333
+hypothetical OCR misses,2,149,147,2,150,0,2.98,2.94,1.96,0.6533333333333333333333333333,1.986666666666666666666666667
+hypothetical OCR misses,5,149,147,2,150,0,7.45,7.35,4.90,3.633333333333333333333333333,4.966666666666666666666666667
+hypothetical OCR misses,10,149,147,2,150,0,14.9,14.7,9.8,8.6,9.933333333333333333333333333

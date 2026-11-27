@@ -1,0 +1,129 @@
+{
+  "dumps": {
+    "2018-12-31/authors": {
+      "bytes": 298998937,
+      "item": "ol_dump_2018-12-31",
+      "md5": "1e16f9643dc0216f78b84984c754cd0d",
+      "name": "ol_dump_authors_2018-12-31.txt.gz",
+      "url": "https://archive.org/download/ol_dump_2018-12-31/ol_dump_authors_2018-12-31.txt.gz"
+    },
+    "2018-12-31/editions": {
+      "bytes": 5741663096,
+      "item": "ol_dump_2018-12-31",
+      "md5": "379886b360bb6c345083a391ced05514",
+      "name": "ol_dump_editions_2018-12-31.txt.gz",
+      "url": "https://archive.org/download/ol_dump_2018-12-31/ol_dump_editions_2018-12-31.txt.gz"
+    },
+    "2018-12-31/works": {
+      "bytes": 1433395014,
+      "item": "ol_dump_2018-12-31",
+      "md5": "b096f46f8793edc9d50aebca7596e9c7",
+      "name": "ol_dump_works_2018-12-31.txt.gz",
+      "url": "https://archive.org/download/ol_dump_2018-12-31/ol_dump_works_2018-12-31.txt.gz"
+    },
+    "2021-09-22/editions": {
+      "bytes": 7286807205,
+      "item": "ol_dump_2021-09-22",
+      "md5": "ea3ddc5a7270028c1c7d8d3460c75f2a",
+      "name": "ol_dump_editions_2021-09-22.txt.gz",
+      "url": "https://archive.org/download/ol_dump_2021-09-22/ol_dump_editions_2021-09-22.txt.gz"
+    },
+    "2023-09-30/editions": {
+      "bytes": 9854606862,
+      "item": "ol_dump_2023-09-30",
+      "md5": "fb508142d0a61e22c1745eb9f88a4192",
+      "name": "ol_dump_editions_2023-09-30.txt.gz",
+      "url": "https://archive.org/download/ol_dump_2023-09-30/ol_dump_editions_2023-09-30.txt.gz"
+    },
+    "2026-10-31/editions": {
+      "bytes": 12630804778,
+      "item": "ol_dump_2026-10-31",
+      "md5": "fb8d8d4f9efe156b04f5db25a8979d29",
+      "name": "ol_dump_editions_2026-10-31.txt.gz",
+      "url": "https://archive.org/download/ol_dump_2026-10-31/ol_dump_editions_2026-10-31.txt.gz"
+    },
+    "2026-10-31/redirects": {
+      "bytes": 75673010,
+      "item": "ol_dump_2026-10-31",
+      "md5": "fe092375cc788573c5dddd664ba4163e",
+      "name": "ol_dump_redirects_2026-10-31.txt.gz",
+      "url": "https://archive.org/download/ol_dump_2026-10-31/ol_dump_redirects_2026-10-31.txt.gz"
+    }
+  },
+  "repos": {
+    "catalog_of_copyright_entries_project": {
+      "commit": "82da82952c5f22680e5f8234e24f885d7067b172",
+      "paths": [
+        "xml/TOC.tsv",
+        "xml/1923/1923_v20_n1-125.xml",
+        "xml/1924/1924_v21_n1-135.xml",
+        "xml/1925/1925_v22.xml",
+        "xml/1926/1926_v23.xml",
+        "xml/1927/cc241libr_001-1920.xml",
+        "xml/1928/1928_v25.xml",
+        "xml/1929/1929_v26.xml",
+        "xml/1930/cc271libr_001-2321.xml",
+        "xml/1931/1931_v28.xml",
+        "xml/1931/TOC.tsv",
+        "xml/1932/1932_v29.xml",
+        "xml/1933/1933_v30.xml",
+        "xml/1934/1934_v31.xml",
+        "xml/1935/1935_v32.xml",
+        "xml/1936/1936_v33.xml"
+      ]
+    },
+    "cce-renewals": {
+      "commit": "ebb615621f255694a562faf0a2db1b1cc4cfaabf",
+      "paths": [
+        "data/1950-14A.tsv",
+        "data/1951-1A.tsv",
+        "data/1952-1A.tsv",
+        "data/1953-1A.tsv",
+        "data/1954-1.tsv",
+        "data/1955-1.tsv",
+        "data/1956-1.tsv",
+        "data/1957-1.tsv",
+        "data/1958-1.tsv",
+        "data/1959-1.tsv",
+        "data/1960-1.tsv",
+        "data/1961-1.tsv",
+        "data/1962-1.tsv",
+        "data/1963-1.tsv",
+        "data/1964-1.tsv",
+        "data/1965-1.tsv",
+        "data/1966-1.tsv",
+        "data/1967-1.tsv",
+        "data/1968-1.tsv",
+        "data/1969-1.tsv",
+        "data/1970-1.tsv",
+        "data/1971-1.tsv",
+        "data/1972-1.tsv",
+        "data/1973-1.tsv",
+        "data/1974-1.tsv",
+        "data/1975-1.tsv",
+        "data/1976-1.tsv",
+        "data/1977-1.tsv",
+        "data/1978-from-db.tsv",
+        "data/1979-from-db.tsv",
+        "data/1980-from-db.tsv",
+        "data/1981-from-db.tsv",
+        "data/1982-from-db.tsv",
+        "data/1983-from-db.tsv",
+        "data/1984-from-db.tsv",
+        "data/1985-from-db.tsv",
+        "data/1986-from-db.tsv",
+        "data/1987-from-db.tsv",
+        "data/1988-from-db.tsv",
+        "data/1989-from-db.tsv",
+        "data/1990-from-db.tsv",
+        "data/1991-from-db.tsv",
+        "data/1992-from-db.tsv",
+        "data/1993-from-db.tsv",
+        "data/1995-from-db.tsv",
+        "data/1996-from-db.tsv",
+        "data/2001-from-db.tsv",
+        "data/Makefile"
+      ]
+    }
+  }
+}

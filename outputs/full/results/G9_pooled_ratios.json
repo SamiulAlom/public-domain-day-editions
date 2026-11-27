@@ -1,0 +1,12 @@
+[
+  {
+    "dump": "2020-09-30",
+    "sensitivity": 1.0,
+    "specificity": 1.0
+  },
+  {
+    "dump": "2023-09-30",
+    "sensitivity": 1.0,
+    "specificity": 1.0
+  }
+]

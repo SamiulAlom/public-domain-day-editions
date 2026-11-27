@@ -1,0 +1,11 @@
+# Sources: data/analysis_inputs/full/validation/coder/workyears.csv, data/analysis_inputs/full/validation/coded_audits_input.csv, data/analysis_inputs/full/frame/frame.jsonl.gz, data/analysis_inputs/full/dump_9m_*/editions.jsonl.gz, data/analysis_inputs/full/dump_9m_*/dump_complete.json, outputs/full/results/manual_workyear_ratios.json
+# Confirmed is true 1 for PPV, true 0 for NPV. Eligible excludes U. Within-cell sampling weights are constant. Intervals are from the released validation ratios.
+renewal_status,period,observed_y1,metric,sampled_n,indeterminate_n,eligible_n,true_0_n,true_1_n,confirmed_n,estimate,wilson_lower,wilson_upper
+never_renewed,2012-2018,1,PPV,18,1,17,2,15,15,0.8823529411764706,0.6566364940511412,0.9671202262362074
+never_renewed,2012-2018,0,NPV,50,0,50,50,0,50,1.0,0.9286524008666414,1.0
+never_renewed,2019-2025,1,PPV,83,0,83,2,81,81,0.9759036144578314,0.916336907565837,0.9933668338592725
+never_renewed,2019-2025,0,NPV,50,0,50,50,0,50,1.0,0.9286524008666414,1.0
+renewed,2012-2018,1,PPV,17,0,17,0,17,17,1.0,0.8156818649911483,1.0
+renewed,2012-2018,0,NPV,50,0,50,50,0,50,1.0,0.9286524008666414,1.0
+renewed,2019-2025,1,PPV,82,0,82,3,79,79,0.9634146341463414,0.8978726535639152,0.9874804269184307
+renewed,2019-2025,0,NPV,50,0,50,48,2,48,0.96,0.8653990931249297,0.9889611156723802

@@ -1,0 +1,5 @@
+# Python 3.13.18 in the study runtimes. R packages for the pilot are listed in data/README.md.
+matplotlib==3.10.0
+numpy==2.1.3
+requests==2.34.2
+scipy==1.16.3

@@ -1,0 +1,19 @@
+renewal_year,class,result,n
+1926,A-variant (AA),unmatched,12
+1926,A-variant (AI),unmatched,191
+1926,book-type A,"id found, date differs",79
+1926,book-type A,matched,2018
+1926,book-type A,unmatched,820
+1926,non-A class (B),unmatched,892
+1926,periodical contribution (In ...),matched,3
+1926,periodical contribution (In ...),unmatched,88
+1931,A-variant (A),unmatched,51
+1931,A-variant (AA),unmatched,334
+1931,A-variant (AI),unmatched,150
+1931,book-type A,"id found, date differs",52
+1931,book-type A,matched,2753
+1931,book-type A,unmatched,239
+1931,non-A class (B),unmatched,1104
+1931,periodical contribution (In ...),"id found, date differs",1
+1931,periodical contribution (In ...),matched,14
+1931,periodical contribution (In ...),unmatched,8

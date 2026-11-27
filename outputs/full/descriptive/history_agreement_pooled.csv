@@ -1,0 +1,57 @@
+year,cutoff,group,metric,historical_positive,latest_confirmed,latest_unknown_cutoff,linked_works,lower_possible,upper_possible,estimate,status,reason,pilot_G1_book_only_1926,pilot_G1_book_only_1931
+2012,2013-09-30,all,record_recall,20,21,933,22161,0.95,0.95,0.95,identified,bounds coincide,0.692,0.904
+2012,2013-09-30,all,record_precision,20,21,933,22161,0.019916142557651992,0.9047619047619048,,bounded,latest records lack creation dates at cutoff,0.692,0.904
+2012,2013-09-30,all,y1_sensitivity,22,23,249,22161,0.9545454545454546,1.0,,bounded,latest records lack creation dates at cutoff,0.692,0.904
+2012,2013-09-30,all,y1_specificity,22,23,249,22161,0.9887077103753557,0.9999096616830029,,bounded,latest records lack creation dates at cutoff,0.692,0.904
+2013,2014-09-30,all,record_recall,0,1,966,22161,,,,undefined,zero denominator,0.692,0.904
+2013,2014-09-30,all,record_precision,0,1,966,22161,0.0,0.0,0.0,identified,bounds coincide,0.692,0.904
+2013,2014-09-30,all,y1_sensitivity,0,1,280,22161,,,,undefined,zero denominator,0.692,0.904
+2013,2014-09-30,all,y1_specificity,0,1,280,22161,0.9873200667839899,0.9999548756825053,,bounded,latest records lack creation dates at cutoff,0.692,0.904
+2014,2015-09-30,all,record_recall,1,3,1050,22161,1.0,1.0,1.0,identified,bounds coincide,0.692,0.904
+2014,2015-09-30,all,record_precision,1,3,1050,22161,0.000949667616334283,0.3333333333333333,,bounded,latest records lack creation dates at cutoff,0.692,0.904
+2014,2015-09-30,all,y1_sensitivity,1,2,250,22161,1.0,1.0,1.0,identified,bounds coincide,0.692,0.904
+2014,2015-09-30,all,y1_specificity,1,2,250,22161,0.9886732851985559,0.9999548736462094,,bounded,latest records lack creation dates at cutoff,0.692,0.904
+2015,2016-09-30,all,record_recall,0,2,1458,22161,,,,undefined,zero denominator,0.692,0.904
+2015,2016-09-30,all,record_precision,0,2,1458,22161,0.0,0.0,0.0,identified,bounds coincide,0.692,0.904
+2015,2016-09-30,all,y1_sensitivity,0,2,289,22161,,,,undefined,zero denominator,0.692,0.904
+2015,2016-09-30,all,y1_specificity,0,2,289,22161,0.9868688236090429,0.9999097513650106,,bounded,latest records lack creation dates at cutoff,0.692,0.904
+2016,2017-09-30,all,record_recall,0,5,2090,22161,,,,undefined,zero denominator,0.692,0.904
+2016,2017-09-30,all,record_precision,0,5,2090,22161,0.0,0.0,0.0,identified,bounds coincide,0.692,0.904
+2016,2017-09-30,all,y1_sensitivity,0,11,273,22161,,,,undefined,zero denominator,0.692,0.904
+2016,2017-09-30,all,y1_specificity,0,11,273,22161,0.9871846938315058,0.9995036325075584,,bounded,latest records lack creation dates at cutoff,0.692,0.904
+2017,2018-09-30,all,record_recall,6,9,4686,22161,1.0,1.0,1.0,identified,bounds coincide,0.692,0.904
+2017,2018-09-30,all,record_precision,6,9,4686,22161,0.0012779552715654952,0.6666666666666666,,bounded,latest records lack creation dates at cutoff,0.692,0.904
+2017,2018-09-30,all,y1_sensitivity,2,10,296,22161,1.0,1.0,1.0,identified,bounds coincide,0.692,0.904
+2017,2018-09-30,all,y1_specificity,2,10,296,22161,0.9862809693578231,0.9996389728778374,,bounded,latest records lack creation dates at cutoff,0.692,0.904
+2018,2019-09-30,all,record_recall,13,18,4721,22161,0.9230769230769231,0.9230769230769231,0.9230769230769231,identified,bounds coincide,0.692,0.904
+2018,2019-09-30,all,record_precision,13,18,4721,22161,0.0025321797847647183,0.6666666666666666,,bounded,latest records lack creation dates at cutoff,0.692,0.904
+2018,2019-09-30,all,y1_sensitivity,10,20,416,22161,1.0,1.0,1.0,identified,bounds coincide,0.692,0.904
+2018,2019-09-30,all,y1_specificity,10,20,416,22161,0.9807683626021398,0.9995485531127263,,bounded,latest records lack creation dates at cutoff,0.692,0.904
+2019,2020-09-30,all,record_recall,57,195,4122,22161,1.0,1.0,1.0,identified,bounds coincide,0.692,0.904
+2019,2020-09-30,all,record_precision,57,195,4122,22161,0.01320361362056984,0.2923076923076923,,bounded,latest records lack creation dates at cutoff,0.692,0.904
+2019,2020-09-30,all,y1_sensitivity,55,91,241,22161,1.0,1.0,1.0,identified,bounds coincide,0.692,0.904
+2019,2020-09-30,all,y1_specificity,55,91,241,22161,0.9874694653035375,0.9983714828553334,,bounded,latest records lack creation dates at cutoff,0.692,0.904
+2020,2021-09-22,all,record_recall,791,954,3837,22161,0.9873577749683944,0.9873577749683944,0.9873577749683944,identified,bounds coincide,0.692,0.904
+2020,2021-09-22,all,record_precision,791,954,3837,22161,0.16301398455437277,0.8186582809224319,,bounded,latest records lack creation dates at cutoff,0.692,0.904
+2020,2021-09-22,all,y1_sensitivity,148,180,207,22161,0.9864864864864865,0.9864864864864865,0.9864864864864865,identified,bounds coincide,0.692,0.904
+2020,2021-09-22,all,y1_specificity,148,180,207,22161,0.9890519238631718,0.9984554581383728,,bounded,latest records lack creation dates at cutoff,0.692,0.904
+2021,2022-09-30,all,record_recall,3170,5160,7266,22161,0.9861198738170347,0.9861198738170347,0.9861198738170347,identified,bounds coincide,0.692,0.904
+2021,2022-09-30,all,record_precision,3170,5160,7266,22161,0.251569290197972,0.6058139534883721,,bounded,latest records lack creation dates at cutoff,0.692,0.904
+2021,2022-09-30,all,y1_sensitivity,242,278,248,22161,0.9958677685950413,0.9958677685950413,0.9958677685950413,identified,bounds coincide,0.692,0.904
+2021,2022-09-30,all,y1_specificity,242,278,248,22161,0.9869975820064784,0.998311966786806,,bounded,latest records lack creation dates at cutoff,0.692,0.904
+2022,2023-09-30,all,record_recall,2625,3190,1105,22161,0.9977142857142857,0.9977142857142857,0.9977142857142857,identified,bounds coincide,0.692,0.904
+2022,2023-09-30,all,record_precision,2625,3190,1105,22161,0.609778812572759,0.8210031347962382,,bounded,latest records lack creation dates at cutoff,0.692,0.904
+2022,2023-09-30,all,y1_sensitivity,310,364,105,22161,1.0,1.0,1.0,identified,bounds coincide,0.692,0.904
+2022,2023-09-30,all,y1_specificity,310,364,105,22161,0.9927234451512517,0.9975287172211799,,bounded,latest records lack creation dates at cutoff,0.692,0.904
+2023,2024-09-30,all,record_recall,294,388,133,22161,0.9931972789115646,0.9931972789115646,0.9931972789115646,identified,bounds coincide,0.692,0.904
+2023,2024-09-30,all,record_precision,294,388,133,22161,0.5604606525911708,0.7525773195876289,,bounded,latest records lack creation dates at cutoff,0.692,0.904
+2023,2024-09-30,all,y1_sensitivity,140,182,67,22161,1.0,1.0,1.0,identified,bounds coincide,0.692,0.904
+2023,2024-09-30,all,y1_specificity,140,182,67,22161,0.9950501793742337,0.9980927296671359,,bounded,latest records lack creation dates at cutoff,0.692,0.904
+2024,2025-09-30,all,record_recall,192,212,80,22161,0.9895833333333334,0.9895833333333334,0.9895833333333334,identified,bounds coincide,0.692,0.904
+2024,2025-09-30,all,record_precision,192,212,80,22161,0.6506849315068494,0.8962264150943396,,bounded,latest records lack creation dates at cutoff,0.692,0.904
+2024,2025-09-30,all,y1_sensitivity,105,116,27,22161,1.0,1.0,1.0,identified,bounds coincide,0.692,0.904
+2024,2025-09-30,all,y1_specificity,105,116,27,22161,0.9982771128037722,0.9995012694958288,,bounded,latest records lack creation dates at cutoff,0.692,0.904
+2025,2026-09-30,all,record_recall,123,123,0,22161,1.0,1.0,1.0,identified,bounds coincide,0.692,0.904
+2025,2026-09-30,all,record_precision,123,123,0,22161,1.0,1.0,1.0,identified,bounds coincide,0.692,0.904
+2025,2026-09-30,all,y1_sensitivity,87,87,0,22161,1.0,1.0,1.0,identified,bounds coincide,0.692,0.904
+2025,2026-09-30,all,y1_specificity,87,87,0,22161,1.0,1.0,1.0,identified,bounds coincide,0.692,0.904

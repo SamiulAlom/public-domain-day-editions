@@ -1,0 +1,3 @@
+metric,difference,u_as_0_difference,u_as_1_difference,lower,upper,valid_replicates,definition
+precision,0.0,0.0,0.0,0.0,0.0,2000,renewed 1923-1929 minus renewed 1930-1935; design-stratum bootstrap; diagnostic only
+recall,0.014743750391926436,0.014743750391926436,0.007829741921930311,-0.08653054199985635,0.11834489593185271,2000,renewed 1923-1929 minus renewed 1930-1935; design-stratum bootstrap; diagnostic only

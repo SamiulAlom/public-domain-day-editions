@@ -1,0 +1,9 @@
+{
+  "bytes": 1232643243,
+  "limitation": "D2 operational first opening uses earliest observed pd/pdus rights_timestamp; source timestamp is last rights update, not historical first-opening proof",
+  "matched_missing_timestamp": 0,
+  "observed_md5": "d7ff9b57ba1652438891ef17923c04e1",
+  "read_utc": "2026-11-19T10:44:48.451945+00:00",
+  "schema_reference": "https://github.com/hathitrust/hathifiles",
+  "url": "https://www.hathitrust.org/files/hathifiles/hathi_full_20261101.txt.gz"
+}

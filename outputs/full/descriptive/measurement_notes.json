@@ -1,0 +1,61 @@
+{
+  "D4": "post-hoc book-only renewal restriction; cohort coverage differs",
+  "G5": "recall below target; scope is pre-2019 catalogued linked works",
+  "G6": "No renewed 1926 versus 1931 between-group comparison",
+  "R6": "frozen pilot labels every accepted link high; R6 may coincide with main frame",
+  "approved_pilot_limitations": {
+    "G1": {
+      "all_rows": 0.544,
+      "book_only": 0.8,
+      "book_only_1926": 0.692,
+      "book_only_1931": 0.904,
+      "limitation": "Missing entries in the transcribed 1926 Books volume",
+      "sources": [
+        "outputs/pilot_metrics.csv",
+        "outputs/pilot/G1_by_class.csv"
+      ]
+    },
+    "G5": {
+      "denominator": 103,
+      "numerator": 67,
+      "recall": 0.65,
+      "sources": [
+        "outputs/pilot/second_reader_G5.csv",
+        "outputs/pilot/gates.md"
+      ],
+      "wilson_lower": 0.554,
+      "wilson_upper": 0.736
+    },
+    "G6": {
+      "renewed": {
+        "1926": {
+          "denominator": 28,
+          "numerator": 16,
+          "recall": 0.5714285714285714,
+          "wilson_lower": 0.3907078562746876,
+          "wilson_upper": 0.734914528758763
+        },
+        "1931": {
+          "denominator": 23,
+          "numerator": 16,
+          "recall": 0.6956521739130435,
+          "wilson_lower": 0.49134243731240795,
+          "wilson_upper": 0.8439597554678597
+        }
+      },
+      "sha256": "6b41fd8cfe103ca313f3ab13466034a6ccdd10f78478d90a625f503b22985910",
+      "source": "outputs/pilot/G6_recall_by_group.csv"
+    },
+    "scope": "unweighted checkpoint pilot, cohorts 1926 and 1931",
+    "sha256": "768ffbc27b4fe5346320dbb2960d6763d84bed41b05b6a1203b17cfd6e0c5640",
+    "source": "outputs/pilot/gates.md"
+  },
+  "interpretation": "recorded issuance after entry; catalogue growth and print-on-demand are alternative explanations",
+  "lag_missing_years": {
+    "12m": "2023",
+    "6m": "2020",
+    "9m": "",
+    "unlimited": ""
+  },
+  "uncertainty": "conditional author bootstrap, not common calendar shocks"
+}

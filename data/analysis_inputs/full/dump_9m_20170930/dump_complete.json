@@ -1,0 +1,66 @@
+{
+  "counts": {
+    "attached": 62423,
+    "parseable": 61056
+  },
+  "dump": "2017-09-30",
+  "frame_sha256": "8cb21ec3106162ac0a113a793ec29b3aa305cb9918fe57f52ad26c27731f84b3",
+  "lag": "9m",
+  "redirect_cycles": {
+    "cycle_count": 19,
+    "cycle_member_count": 19,
+    "cycle_members": [
+      "/authors/OL7140659A",
+      "/books/OL25419788M",
+      "/books/ia:bub_gb_YBzQ3SlhJmcC",
+      "/books/ia:cihm_81125",
+      "/books/ia:claudiabadjokeba00annm",
+      "/books/ia:dethroningkingho00maci",
+      "/books/ia:greeningofwestbr00nels",
+      "/books/ia:handbookofnorth011stur",
+      "/books/ia:lawrenceleachofs03leac",
+      "/books/ia:mysticalmagicalm00tann",
+      "/books/ia:objectorientedan00pete",
+      "/books/ia:plottokilljackie00hon_33f",
+      "/books/ia:queenofscene00lati",
+      "/books/ia:rhythmaccompanim02irwi",
+      "/books/ia:sylviebruno00carrrich",
+      "/books/ia:washburnfamilyin00wash",
+      "/books/ia:whencircuscameto00yepl_0",
+      "/books/ia:wildanimusshap00shap",
+      "/books/ia:williamhazlitt01birr"
+    ],
+    "cycle_members_cap": 100,
+    "cycle_members_truncated": false
+  },
+  "reference_diagnostics_description": "Reference-representation diagnostics; non-dict forms include ordinary string keys, not necessarily old-schema errors",
+  "reference_non_dict_records": {
+    "editions.authors": 5,
+    "editions.key": 25594955,
+    "editions.location": 615762,
+    "editions.type": 0,
+    "editions.works": 0,
+    "redirects.authors": 0,
+    "redirects.key": 463981,
+    "redirects.location": 463979,
+    "redirects.type": 0,
+    "redirects.works": 0
+  },
+  "resume_replays_gzip_prefix": true,
+  "seconds_this_attempt": 2906.985479388,
+  "source": {
+    "bytes": 5662765781,
+    "item": "ol_dump_2017-09-30",
+    "md5": "9953fd42cb0504961f5f2d6484914832",
+    "name": "ol_dump_editions_2017-09-30.txt.gz",
+    "url": "https://archive.org/download/ol_dump_2017-09-30/ol_dump_editions_2017-09-30.txt.gz"
+  },
+  "source_quality_counts": {
+    "editions.unparseable_or_ambiguous_year": 911446,
+    "redirects.missing_or_invalid_location": 2
+  },
+  "source_quality_policy": "Counts are diagnostic occurrences per field/reason (may overlap); only crashing field operations receive empty defaults; HEAD year parsing preserved; TSV key authoritative; cycle members and feeders resolve to themselves",
+  "years": [
+    2016
+  ]
+}

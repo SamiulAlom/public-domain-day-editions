@@ -1,0 +1,17 @@
+dump,scope,metric,ratio,status
+2023-09-30,pooled,sensitivity,1.0,computed
+2023-09-30,pooled,specificity,0.9825783972125436,computed
+2023-09-30,pooled,record_precision,0.4583333333333333,computed
+2023-09-30,pooled,record_recall,0.9126637554585153,computed
+2023-09-30,renewed-1926,sensitivity,1.0,computed
+2023-09-30,renewed-1926,specificity,0.9708029197080292,computed
+2023-09-30,renewed-1926,record_precision,0.46411483253588515,computed
+2023-09-30,renewed-1926,record_recall,0.9065420560747663,computed
+2023-09-30,renewed-1931,sensitivity,1.0,computed
+2023-09-30,renewed-1931,specificity,0.9933333333333333,computed
+2023-09-30,renewed-1931,record_precision,0.39473684210526316,computed
+2023-09-30,renewed-1931,record_recall,1.0,computed
+2023-09-30,group_difference,sensitivity,0.0,PASS
+2023-09-30,group_difference,specificity,0.022530413625304058,PASS
+2023-09-30,group_difference,record_precision,0.06937799043062198,FAIL_OR_NOT_ESTIMABLE
+2023-09-30,group_difference,record_recall,0.09345794392523366,FAIL_OR_NOT_ESTIMABLE

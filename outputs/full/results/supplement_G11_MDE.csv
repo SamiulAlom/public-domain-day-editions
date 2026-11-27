@@ -1,0 +1,4 @@
+simulation,scenario,rho,MDE_expected_theta,scale,status,interpretation
+SIMULATION: G11 D1 author-block resampling (not observed effects),0,0,0.0131718175106353,expected balanced theta,FAIL,Failed feasibility simulation; null rejection precludes interpreting the MDE
+SIMULATION: G11 D1 author-block resampling (not observed effects),1,0.01,0.0117054191362396,expected balanced theta,FAIL,Failed feasibility simulation; null rejection precludes interpreting the MDE
+SIMULATION: G11 D1 author-block resampling (not observed effects),2,0.05,0.0146311176828919,expected balanced theta,REPORT_ONLY,Failed feasibility simulation; null rejection precludes interpreting the MDE

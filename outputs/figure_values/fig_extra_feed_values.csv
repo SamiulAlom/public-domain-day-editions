@@ -1,0 +1,85 @@
+publication_year,series,links,source_column,source_file,source_row
+2012,All links,23,total,outputs/full/review/bulk_feed_by_year.csv,7
+2012,Better World Books,0,bwb_any,outputs/full/review/bulk_feed_by_year.csv,7
+2012,Amazon,1,amazon_any,outputs/full/review/bulk_feed_by_year.csv,7
+2012,Library MARC,21,marc_any,outputs/full/review/bulk_feed_by_year.csv,7
+2012,Other tags only,0,other_tagged,outputs/full/review/bulk_feed_by_year.csv,7
+2012,Untagged,1,non_bulk_untagged,outputs/full/review/bulk_feed_by_year.csv,7
+2013,All links,0,total,outputs/full/review/bulk_feed_by_year.csv,15
+2013,Better World Books,0,bwb_any,outputs/full/review/bulk_feed_by_year.csv,15
+2013,Amazon,0,amazon_any,outputs/full/review/bulk_feed_by_year.csv,15
+2013,Library MARC,0,marc_any,outputs/full/review/bulk_feed_by_year.csv,15
+2013,Other tags only,0,other_tagged,outputs/full/review/bulk_feed_by_year.csv,15
+2013,Untagged,0,non_bulk_untagged,outputs/full/review/bulk_feed_by_year.csv,15
+2014,All links,1,total,outputs/full/review/bulk_feed_by_year.csv,23
+2014,Better World Books,0,bwb_any,outputs/full/review/bulk_feed_by_year.csv,23
+2014,Amazon,0,amazon_any,outputs/full/review/bulk_feed_by_year.csv,23
+2014,Library MARC,0,marc_any,outputs/full/review/bulk_feed_by_year.csv,23
+2014,Other tags only,0,other_tagged,outputs/full/review/bulk_feed_by_year.csv,23
+2014,Untagged,1,non_bulk_untagged,outputs/full/review/bulk_feed_by_year.csv,23
+2015,All links,0,total,outputs/full/review/bulk_feed_by_year.csv,31
+2015,Better World Books,0,bwb_any,outputs/full/review/bulk_feed_by_year.csv,31
+2015,Amazon,0,amazon_any,outputs/full/review/bulk_feed_by_year.csv,31
+2015,Library MARC,0,marc_any,outputs/full/review/bulk_feed_by_year.csv,31
+2015,Other tags only,0,other_tagged,outputs/full/review/bulk_feed_by_year.csv,31
+2015,Untagged,0,non_bulk_untagged,outputs/full/review/bulk_feed_by_year.csv,31
+2016,All links,0,total,outputs/full/review/bulk_feed_by_year.csv,39
+2016,Better World Books,0,bwb_any,outputs/full/review/bulk_feed_by_year.csv,39
+2016,Amazon,0,amazon_any,outputs/full/review/bulk_feed_by_year.csv,39
+2016,Library MARC,0,marc_any,outputs/full/review/bulk_feed_by_year.csv,39
+2016,Other tags only,0,other_tagged,outputs/full/review/bulk_feed_by_year.csv,39
+2016,Untagged,0,non_bulk_untagged,outputs/full/review/bulk_feed_by_year.csv,39
+2017,All links,12,total,outputs/full/review/bulk_feed_by_year.csv,47
+2017,Better World Books,0,bwb_any,outputs/full/review/bulk_feed_by_year.csv,47
+2017,Amazon,0,amazon_any,outputs/full/review/bulk_feed_by_year.csv,47
+2017,Library MARC,0,marc_any,outputs/full/review/bulk_feed_by_year.csv,47
+2017,Other tags only,0,other_tagged,outputs/full/review/bulk_feed_by_year.csv,47
+2017,Untagged,12,non_bulk_untagged,outputs/full/review/bulk_feed_by_year.csv,47
+2018,All links,21,total,outputs/full/review/bulk_feed_by_year.csv,55
+2018,Better World Books,0,bwb_any,outputs/full/review/bulk_feed_by_year.csv,55
+2018,Amazon,2,amazon_any,outputs/full/review/bulk_feed_by_year.csv,55
+2018,Library MARC,5,marc_any,outputs/full/review/bulk_feed_by_year.csv,55
+2018,Other tags only,0,other_tagged,outputs/full/review/bulk_feed_by_year.csv,55
+2018,Untagged,14,non_bulk_untagged,outputs/full/review/bulk_feed_by_year.csv,55
+2019,All links,112,total,outputs/full/review/bulk_feed_by_year.csv,63
+2019,Better World Books,29,bwb_any,outputs/full/review/bulk_feed_by_year.csv,63
+2019,Amazon,86,amazon_any,outputs/full/review/bulk_feed_by_year.csv,63
+2019,Library MARC,0,marc_any,outputs/full/review/bulk_feed_by_year.csv,63
+2019,Other tags only,0,other_tagged,outputs/full/review/bulk_feed_by_year.csv,63
+2019,Untagged,6,non_bulk_untagged,outputs/full/review/bulk_feed_by_year.csv,63
+2020,All links,1690,total,outputs/full/review/bulk_feed_by_year.csv,71
+2020,Better World Books,1611,bwb_any,outputs/full/review/bulk_feed_by_year.csv,71
+2020,Amazon,86,amazon_any,outputs/full/review/bulk_feed_by_year.csv,71
+2020,Library MARC,0,marc_any,outputs/full/review/bulk_feed_by_year.csv,71
+2020,Other tags only,0,other_tagged,outputs/full/review/bulk_feed_by_year.csv,71
+2020,Untagged,3,non_bulk_untagged,outputs/full/review/bulk_feed_by_year.csv,71
+2021,All links,5640,total,outputs/full/review/bulk_feed_by_year.csv,79
+2021,Better World Books,5454,bwb_any,outputs/full/review/bulk_feed_by_year.csv,79
+2021,Amazon,258,amazon_any,outputs/full/review/bulk_feed_by_year.csv,79
+2021,Library MARC,0,marc_any,outputs/full/review/bulk_feed_by_year.csv,79
+2021,Other tags only,7,other_tagged,outputs/full/review/bulk_feed_by_year.csv,79
+2021,Untagged,6,non_bulk_untagged,outputs/full/review/bulk_feed_by_year.csv,79
+2022,All links,4257,total,outputs/full/review/bulk_feed_by_year.csv,87
+2022,Better World Books,4157,bwb_any,outputs/full/review/bulk_feed_by_year.csv,87
+2022,Amazon,163,amazon_any,outputs/full/review/bulk_feed_by_year.csv,87
+2022,Library MARC,5,marc_any,outputs/full/review/bulk_feed_by_year.csv,87
+2022,Other tags only,17,other_tagged,outputs/full/review/bulk_feed_by_year.csv,87
+2022,Untagged,10,non_bulk_untagged,outputs/full/review/bulk_feed_by_year.csv,87
+2023,All links,401,total,outputs/full/review/bulk_feed_by_year.csv,95
+2023,Better World Books,383,bwb_any,outputs/full/review/bulk_feed_by_year.csv,95
+2023,Amazon,20,amazon_any,outputs/full/review/bulk_feed_by_year.csv,95
+2023,Library MARC,0,marc_any,outputs/full/review/bulk_feed_by_year.csv,95
+2023,Other tags only,5,other_tagged,outputs/full/review/bulk_feed_by_year.csv,95
+2023,Untagged,7,non_bulk_untagged,outputs/full/review/bulk_feed_by_year.csv,95
+2024,All links,279,total,outputs/full/review/bulk_feed_by_year.csv,103
+2024,Better World Books,268,bwb_any,outputs/full/review/bulk_feed_by_year.csv,103
+2024,Amazon,2,amazon_any,outputs/full/review/bulk_feed_by_year.csv,103
+2024,Library MARC,0,marc_any,outputs/full/review/bulk_feed_by_year.csv,103
+2024,Other tags only,7,other_tagged,outputs/full/review/bulk_feed_by_year.csv,103
+2024,Untagged,4,non_bulk_untagged,outputs/full/review/bulk_feed_by_year.csv,103
+2025,All links,235,total,outputs/full/review/bulk_feed_by_year.csv,111
+2025,Better World Books,211,bwb_any,outputs/full/review/bulk_feed_by_year.csv,111
+2025,Amazon,2,amazon_any,outputs/full/review/bulk_feed_by_year.csv,111
+2025,Library MARC,0,marc_any,outputs/full/review/bulk_feed_by_year.csv,111
+2025,Other tags only,1,other_tagged,outputs/full/review/bulk_feed_by_year.csv,111
+2025,Untagged,21,non_bulk_untagged,outputs/full/review/bulk_feed_by_year.csv,111

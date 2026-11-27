@@ -1,0 +1,138 @@
+[
+  {
+    "effective_n": 49.99999999999999,
+    "eligible_n": 50,
+    "estimate": 1.0,
+    "lower": 0.9286524008666414,
+    "metric": "NPV",
+    "stratum": [
+      0,
+      0,
+      0
+    ],
+    "u_as_0_estimate": 1.0,
+    "u_as_1_estimate": 1.0,
+    "upper": 1.0,
+    "weighted_true_0": 117071.0,
+    "weighted_true_1": 0
+  },
+  {
+    "effective_n": 50.0,
+    "eligible_n": 50,
+    "estimate": 1.0,
+    "lower": 0.9286524008666414,
+    "metric": "NPV",
+    "stratum": [
+      0,
+      0,
+      1
+    ],
+    "u_as_0_estimate": 1.0,
+    "u_as_1_estimate": 1.0,
+    "upper": 1.0,
+    "weighted_true_0": 116448.0,
+    "weighted_true_1": 0
+  },
+  {
+    "effective_n": 50.00000000000001,
+    "eligible_n": 50,
+    "estimate": 1.0,
+    "lower": 0.9286524008666414,
+    "metric": "NPV",
+    "stratum": [
+      0,
+      1,
+      0
+    ],
+    "u_as_0_estimate": 1.0,
+    "u_as_1_estimate": 1.0,
+    "upper": 1.0,
+    "weighted_true_0": 38021.0,
+    "weighted_true_1": 0
+  },
+  {
+    "effective_n": 49.999999999999986,
+    "eligible_n": 50,
+    "estimate": 0.96,
+    "lower": 0.8653990931249297,
+    "metric": "NPV",
+    "stratum": [
+      0,
+      1,
+      1
+    ],
+    "u_as_0_estimate": 0.96,
+    "u_as_1_estimate": 0.96,
+    "upper": 0.9889611156723802,
+    "weighted_true_0": 36088.31999999999,
+    "weighted_true_1": 1503.6799999999998
+  },
+  {
+    "effective_n": 17.0,
+    "eligible_n": 17,
+    "estimate": 0.8823529411764706,
+    "lower": 0.6566364940511412,
+    "metric": "PPV",
+    "stratum": [
+      1,
+      0,
+      0
+    ],
+    "u_as_0_estimate": 0.8333333333333334,
+    "u_as_1_estimate": 0.8888888888888888,
+    "upper": 0.9671202262362074,
+    "weighted_true_0": 2.0,
+    "weighted_true_1": 15.0
+  },
+  {
+    "effective_n": 82.99999999999999,
+    "eligible_n": 83,
+    "estimate": 0.9759036144578314,
+    "lower": 0.916336907565837,
+    "metric": "PPV",
+    "stratum": [
+      1,
+      0,
+      1
+    ],
+    "u_as_0_estimate": 0.9759036144578314,
+    "u_as_1_estimate": 0.9759036144578314,
+    "upper": 0.9933668338592725,
+    "weighted_true_0": 15.445783132530119,
+    "weighted_true_1": 625.5542168674698
+  },
+  {
+    "effective_n": 17.0,
+    "eligible_n": 17,
+    "estimate": 1.0,
+    "lower": 0.8156818649911483,
+    "metric": "PPV",
+    "stratum": [
+      1,
+      1,
+      0
+    ],
+    "u_as_0_estimate": 1.0,
+    "u_as_1_estimate": 1.0,
+    "upper": 1.0,
+    "weighted_true_0": 0,
+    "weighted_true_1": 17.0
+  },
+  {
+    "effective_n": 82.0,
+    "eligible_n": 82,
+    "estimate": 0.9634146341463414,
+    "lower": 0.8978726535639152,
+    "metric": "PPV",
+    "stratum": [
+      1,
+      1,
+      1
+    ],
+    "u_as_0_estimate": 0.9634146341463414,
+    "u_as_1_estimate": 0.9634146341463414,
+    "upper": 0.9874804269184307,
+    "weighted_true_0": 16.317073170731707,
+    "weighted_true_1": 429.68292682926824
+  }
+]

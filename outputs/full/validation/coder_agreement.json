@@ -1,0 +1,26 @@
+{
+  "edition_links": {
+    "kappa": 0.9218139171227522,
+    "observed_agreement": 0.9975,
+    "paired_n": 400,
+    "undefined_reason": ""
+  },
+  "renewal": {
+    "kappa": 0.9669610801524195,
+    "observed_agreement": 0.9833333333333333,
+    "paired_n": 300,
+    "undefined_reason": ""
+  },
+  "work_links": {
+    "kappa": 0.8980063746015874,
+    "observed_agreement": 0.9117647058823529,
+    "paired_n": 408,
+    "undefined_reason": ""
+  },
+  "workyears": {
+    "kappa": 0.8838334946757018,
+    "observed_agreement": 0.9325,
+    "paired_n": 400,
+    "undefined_reason": ""
+  }
+}

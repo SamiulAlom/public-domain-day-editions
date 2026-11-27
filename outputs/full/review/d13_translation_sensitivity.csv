@@ -1,0 +1,9 @@
+# Sources: outputs/full/validation/agreement/adjudication_proposed.csv, outputs/full/validation/agreement/adjudication2_u.csv, data/analysis_inputs/full/validation/coded_audits_input.csv
+# Count registrations (blind IDs). Explicit 028 tags include variants and different-work decisions. Translation-inclusive reasons can combine translation and variant titles.
+# Alternative work-link precision/recall unavailable: adjudicated lists do not classify every candidate ID by translation relative to its registration, including cases of reader agreement.
+sheet,first_round_disagreements,second_round_reviews,distinct_reviewed_rows,first_round_028_tagged_rows,translation_rule_tagged_rows,translation_included_in_decision_rows,translation_unresolved_rows,translation_included_ids,translation_unresolved_ids
+all,69,191,246,27,0,3,1,84d2be4da32fa46b7c4e5c877a66b22c 9ee7245850a4b8f37beb48083c987cb4 a053ec2fe80535a725a11b61fac682d2,58865ceb2fc729907fd961ab7dcefbac
+work_links,36,0,36,25,0,3,0,84d2be4da32fa46b7c4e5c877a66b22c 9ee7245850a4b8f37beb48083c987cb4 a053ec2fe80535a725a11b61fac682d2,
+edition_links,1,0,1,0,0,0,1,,58865ceb2fc729907fd961ab7dcefbac
+workyears,27,39,52,2,0,0,0,,
+renewal,5,152,157,0,0,0,0,,
